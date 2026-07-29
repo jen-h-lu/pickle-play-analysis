@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rproj.user/
+
+data/*
+!data/README.md
+
+*.csv
+*.parquet
+*.rds
+
+.DS_Store
